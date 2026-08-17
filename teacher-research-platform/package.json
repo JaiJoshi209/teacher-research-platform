@@ -1,0 +1,13 @@
+{
+  "name": "meridian-research-console",
+  "version": "1.0.0",
+  "description": "Teacher Assessment & Learning Data Platform — static front-end, local or Supabase-backed cloud storage.",
+  "private": true,
+  "scripts": {
+    "start": "http-server -c-1 -o -p 5500",
+    "dev": "http-server -c-1 -o -p 5500"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
